@@ -21,8 +21,8 @@
   "type": "module",
   "exports": {
     ".": {
-      "default": "./dist/index.js",
-      "types": "./src/index.ts"
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     }
   },
   "main": "./dist/index.js",
@@ -55,7 +55,8 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "@types/react": "^18.3.31",
-    "@types/react-dom": "^18.3.7"
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "eslint": "9.39.5"
   }
 }
