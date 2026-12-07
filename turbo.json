@@ -5,7 +5,10 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
-      "outputs": ["dist/**"]
+      "outputs": [
+        "dist/**",
+        "node_modules/.cache/typescript/tsconfig.build.tsbuildinfo"
+      ]
     },
     "build-storybook": {
       "dependsOn": ["^build-storybook"],
@@ -28,9 +31,11 @@
       "cache": false,
       "persistent": true
     },
-    "test": {},
+    "test": {
+      "dependsOn": ["^build"]
+    },
     "typecheck": {
-      "dependsOn": ["^typecheck"],
+      "dependsOn": ["^typecheck", "^build"],
       "outputs": ["node_modules/.cache/typescript/*.tsbuildinfo"]
     }
   }
