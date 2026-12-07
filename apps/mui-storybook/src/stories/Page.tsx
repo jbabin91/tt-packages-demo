@@ -4,11 +4,10 @@ import { useState } from 'react';
 
 import { Header } from './Header';
 
-type User = {
-  name: string;
-};
-
 export const Page = () => {
+  type User = {
+    name: string;
+  };
   const [user, setUser] = useState<User | null | undefined>(null);
 
   return (

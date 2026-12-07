@@ -1,3 +1,4 @@
+// eslint-disable-next-line unicorn/require-module-specifiers -- type-only module augmentation
 import type {} from '@mui/lab/themeAugmentation';
 import {
   type Components,
@@ -9,6 +10,7 @@ import {
   type ThemeOptions,
 } from '@mui/material';
 import type { TypographyOptions } from '@mui/material/styles/createTypography.js';
+// eslint-disable-next-line unicorn/require-module-specifiers -- type-only module augmentation
 import type {} from '@mui/x-data-grid/themeAugmentation';
 
 import {

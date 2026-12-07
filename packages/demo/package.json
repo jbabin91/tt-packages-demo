@@ -40,6 +40,6 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "eslint": "9.39.5"
+    "eslint": "10.16.0"
   }
 }
