@@ -58,6 +58,8 @@ export default tseslint.config(
         },
       ],
       'unicorn/name-replacements': 'off',
+      // Contradicts single-line-block-comment-style for a JSDoc type annotation.
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       'unicorn/no-null': 'off',
       'unicorn/prevent-abbreviations': 'off',
     },

@@ -5,8 +5,8 @@ import {
   ThemeProvider,
 } from '@jbabin91/mui-theme';
 import { withThemeFromJSXProvider } from '@storybook/addon-themes';
-import type { Preview, ReactRenderer } from '@storybook/react';
-import { themes } from '@storybook/theming';
+import type { Preview, ReactRenderer } from '@storybook/react-vite';
+import { themes } from 'storybook/theming';
 
 const preview = {
   decorators: [

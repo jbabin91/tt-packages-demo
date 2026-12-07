@@ -1,6 +1,9 @@
 import base from '@repo/eslint-config/base.js';
+import { defineConfig } from 'eslint/config';
+import storybook from 'eslint-plugin-storybook';
 
-export default [
+// @ts-expect-error -- typescript-eslint's config types do not match @eslint/core's yet
+export default defineConfig([
   ...base,
   {
     languageOptions: {
@@ -10,4 +13,5 @@ export default [
       },
     },
   },
-];
+  ...storybook.configs['flat/recommended'],
+]);
