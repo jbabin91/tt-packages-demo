@@ -46,7 +46,7 @@
     "prettier-plugin-packagejson": "^3.1.0",
     "sherif": "^1.13.0",
     "turbo": "^2.11.14",
-    "typescript": "^5.9.3",
+    "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.26.0",
