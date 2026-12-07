@@ -1,6 +1,6 @@
 import MuiButton, {
-  type LoadingButtonProps as MuiButtonProps,
-} from '@mui/lab/LoadingButton';
+  type ButtonProps as MuiButtonProps,
+} from '@mui/material/Button';
 import MuiIconButton, {
   type IconButtonProps as MuiIconButtonProps,
 } from '@mui/material/IconButton';

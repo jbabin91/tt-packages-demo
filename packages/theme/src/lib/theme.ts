@@ -9,7 +9,7 @@ import {
   type Theme,
   type ThemeOptions,
 } from '@mui/material';
-import type { TypographyOptions } from '@mui/material/styles/createTypography.js';
+import type { TypographyVariantsOptions } from '@mui/material/styles';
 // eslint-disable-next-line unicorn/require-module-specifiers -- type-only module augmentation
 import type {} from '@mui/x-data-grid/themeAugmentation';
 
@@ -246,7 +246,7 @@ const typography = {
   },
   h6: undefined,
   htmlFontSize: 16,
-} satisfies TypographyOptions;
+} satisfies TypographyVariantsOptions;
 
 const components = {
   MuiAvatar: {
@@ -329,24 +329,9 @@ const components = {
   },
   MuiFormControlLabel: {
     defaultProps: {
-      componentsProps: {
+      slotProps: {
         typography: { variant: 'body2' },
       },
-    },
-  },
-  MuiLoadingButton: {
-    defaultProps: {
-      color: 'accent',
-      disableElevation: true,
-      size: 'medium',
-      variant: 'contained',
-    },
-    styleOverrides: {
-      root: ({ theme }) =>
-        theme.unstable_sx({
-          borderRadius: '0.5rem',
-          textTransform: 'none',
-        }),
     },
   },
   MuiOutlinedInput: {
@@ -583,22 +568,6 @@ declare module '@mui/material/Button' {
   }
 
   interface ButtonPropsColorOverrides {
-    accent: true; // add custom color variant to buttons
-    link: true; // add custom color variant to buttons
-    primary: false;
-    warning: false;
-    info: false;
-    inherit: false;
-  }
-}
-
-declare module '@mui/lab/LoadingButton' {
-  // Update the Button's variant prop options
-  interface LoadingButtonPropsVariantOverrides {
-    outlined: false; // disable `outlined` variant
-  }
-
-  interface LoadingButtonPropsColorOverrides {
     accent: true; // add custom color variant to buttons
     link: true; // add custom color variant to buttons
     primary: false;
