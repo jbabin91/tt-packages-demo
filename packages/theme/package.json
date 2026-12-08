@@ -21,8 +21,8 @@
   "type": "module",
   "exports": {
     ".": {
-      "default": "./dist/index.js",
-      "types": "./src/index.ts"
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     }
   },
   "main": "./dist/index.js",
@@ -39,23 +39,35 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@emotion/react": "^11.14.0",
-    "@emotion/styled": "^11.14.1",
-    "@mui/lab": "6.0.0-dev.240424162023-9968b4889d",
-    "@mui/material": "^6.5.0",
-    "@mui/x-charts": "^7.29.1",
-    "@mui/x-data-grid": "^7.29.13",
-    "@mui/x-date-pickers": "^7.29.4",
-    "@mui/x-tree-view": "^7.29.10",
-    "dayjs": "^1.11.23",
-    "notistack": "^3.0.2",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "notistack": "^3.0.2"
   },
   "devDependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/lab": "9.0.0-beta.11",
+    "@mui/material": "^9.6.0",
+    "@mui/x-charts": "^9.19.0",
+    "@mui/x-data-grid": "^9.19.0",
+    "@mui/x-date-pickers": "^9.19.0",
+    "@mui/x-tree-view": "^9.19.0",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "@types/react": "^18.3.31",
-    "@types/react-dom": "^18.3.7"
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "10.16.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/lab": "^9.0.0-beta.11 || ^9.0.1-beta.0",
+    "@mui/material": "^9.6.0",
+    "@mui/x-charts": "^9.19.0",
+    "@mui/x-data-grid": "^9.19.0",
+    "@mui/x-date-pickers": "^9.19.0",
+    "@mui/x-tree-view": "^9.19.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   }
 }

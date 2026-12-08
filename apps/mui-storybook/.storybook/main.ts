@@ -1,16 +1,20 @@
+import { createRequire } from 'node:module';
+import path from 'node:path';
+
 import type { StorybookConfig } from '@storybook/react-vite';
+
+const require = createRequire(import.meta.url);
 
 const config = {
   addons: [
-    '@storybook/addon-onboarding',
-    '@storybook/addon-links',
-    '@storybook/addon-essentials',
-    '@chromatic-com/storybook',
-    '@storybook/addon-interactions',
-    '@storybook/addon-themes',
+    getAbsolutePath('@storybook/addon-onboarding'),
+    getAbsolutePath('@storybook/addon-links'),
+    getAbsolutePath('@chromatic-com/storybook'),
+    getAbsolutePath('@storybook/addon-themes'),
+    getAbsolutePath('@storybook/addon-docs'),
   ],
   framework: {
-    name: '@storybook/react-vite',
+    name: getAbsolutePath('@storybook/react-vite'),
     options: {},
   },
   stories: [
@@ -20,3 +24,7 @@ const config = {
 } satisfies StorybookConfig;
 
 export default config;
+
+function getAbsolutePath(value: string): string {
+  return path.dirname(require.resolve(path.join(value, 'package.json')));
+}

@@ -32,13 +32,14 @@
     "build": "tsc -b",
     "check-exports": "attw --pack . --ignore-rules=cjs-resolves-to-esm",
     "clean": "rm -rf .turbo node_modules dist",
-    "dev": "vitest",
+    "dev": "vitest --dir src",
     "lint": "eslint .",
-    "test": "vitest run",
+    "test": "vitest run --dir src",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
-    "@repo/typescript-config": "workspace:*"
+    "@repo/typescript-config": "workspace:*",
+    "eslint": "10.16.0"
   }
 }

@@ -1,3 +1,4 @@
+import { fixupPluginRules } from '@eslint/compat';
 import js from '@eslint/js';
 import prettierConfig from 'eslint-config-prettier';
 import importX from 'eslint-plugin-import-x';
@@ -56,6 +57,9 @@ export default tseslint.config(
           },
         },
       ],
+      'unicorn/name-replacements': 'off',
+      // Contradicts single-line-block-comment-style for a JSDoc type annotation.
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
       'unicorn/no-null': 'off',
       'unicorn/prevent-abbreviations': 'off',
     },
@@ -108,10 +112,12 @@ export default tseslint.config(
         ecmaFeatures: { jsx: true },
       },
     },
+    // react and jsx-a11y cap their eslint peer at 9; the shim fills in the
+    // context methods eslint 10 removed.
     plugins: {
-      'jsx-a11y': jsxA11y,
+      'jsx-a11y': fixupPluginRules(jsxA11y),
       // @ts-ignore
-      react,
+      react: fixupPluginRules(react),
       'react-hooks': reactHooks,
     },
     rules: {

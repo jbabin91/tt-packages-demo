@@ -319,14 +319,24 @@ export {
 
 // MUI X
 export type * from './components/mui-x/charts/index.js';
-// eslint-disable-next-line @typescript-eslint/consistent-type-exports
 export * from './components/mui-x/charts/index.js';
 export type * from './components/mui-x/data-grid/index.js';
 export * from './components/mui-x/data-grid/index.js';
+// Charts exports these names too; the data grid's are the ones re-exported.
+export type {
+  BaseButtonPropsOverrides,
+  BaseIconButtonPropsOverrides,
+  BaseToggleButtonPropsOverrides,
+  LoadingOverlayPropsOverrides,
+  ToolbarButtonProps,
+  ToolbarProps,
+  ToolbarPropsOverrides,
+} from './components/mui-x/data-grid/index.js';
 export type * from './components/mui-x/date-time-picker/index.js';
 export * from './components/mui-x/date-time-picker/index.js';
 export type * from './components/mui-x/tree-view/index.js';
 export * from './components/mui-x/tree-view/index.js';
+export { Toolbar, ToolbarButton } from '@mui/x-data-grid';
 
 // Lab
 export type { MasonryProps } from './components/lab/masonry/index.js';
@@ -351,8 +361,7 @@ export {
 } from './components/lab/timeline/index.js';
 
 // MUI
-export type { ThemeProviderProps } from '@mui/material/styles/ThemeProvider.js';
-export { default as ThemeProvider } from '@mui/material/styles/ThemeProvider.js';
+export { ThemeProvider, type ThemeProviderProps } from '@mui/material/styles';
 
 // Hooks
 export type * from '@mui/material/useAutocomplete';
