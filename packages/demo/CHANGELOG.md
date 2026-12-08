@@ -1,5 +1,11 @@
 # tt-package-demo-2
 
+## 2.0.0
+
+### Major Changes
+
+- [#151](https://github.com/jbabin91/tt-packages-demo/pull/151) [`b668f73`](https://github.com/jbabin91/tt-packages-demo/commit/b668f73380f69e403bbea5a44c393c282fc3a599) Thanks [@jbabin91](https://github.com/jbabin91)! - Add `primaryColor(mode)`, which reads the primary color from `@jbabin91/mui-theme`'s light and dark themes. The package now depends on `@jbabin91/mui-theme` at runtime and takes its peers: install React 19, MUI 9, MUI X 9 and Emotion in the app.
+
 ## 1.4.1
 
 ### Patch Changes
